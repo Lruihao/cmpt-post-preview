@@ -176,6 +176,10 @@
   content-visibility: auto;
   contain: content;
   -webkit-overflow-scrolling: touch;
+
+  .code-block .code-header {
+    top: 0 !important;
+  }
 }
 
 .pp-doc {
